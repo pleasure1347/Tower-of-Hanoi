@@ -1,5 +1,7 @@
 # Tower of Hanoi stack challenge (BIC2214)
 
+**Play online:** https://pleasure1347.github.io/Tower-of-Hanoi-/
+
 A browser game built with plain HTML, CSS and JavaScript. No libraries, no build step.
 ## Run it on your computer
 
@@ -9,7 +11,7 @@ A browser game built with plain HTML, CSS and JavaScript. No libraries, no build
 
 No install and no server are needed. With internet the Inter font loads; offline it falls back to Segoe UI.
 
-Later you can host the same folder on GitHub Pages (steps at the end).
+It is also hosted on GitHub Pages at the link above.
 
 ## Code map
 
@@ -55,9 +57,6 @@ You can also add `#demo-70` to the end of the address.
 
 Also checked: the 3-disk solver gives the brief's 7 moves (A→C, A→B, C→B, A→C, B→A, B→C, A→C), and pressing Hint from any position solves 3, 4 and 5 disks in the minimum moves.
 
-## Put it on GitHub Pages
+## GitHub Pages
 
-1. On github.com, create a new public repository, for example `tower-of-hanoi`.
-2. Upload every file in this folder (keep the `js` folder) with "Add file → Upload files", then Commit.
-3. Go to Settings → Pages. Under "Build and deployment", pick "Deploy from a branch", branch `main`, folder `/ (root)`, Save.
-4. After about a minute the link shows at the top of that page, like `https://<your-username>.github.io/tower-of-hanoi/`.
+This repo is served from the `main` branch, root folder (Settings → Pages → Deploy from a branch → `main` / `(root)`). Every push to `main` updates https://pleasure1347.github.io/Tower-of-Hanoi-/ within a minute or two.
