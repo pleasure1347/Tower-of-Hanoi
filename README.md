@@ -1,6 +1,6 @@
 # Tower of Hanoi stack challenge (BIC2214)
 
-**Play online:** https://pleasure1347.github.io/Tower-of-Hanoi-/
+**Play online:** https://pleasure1347.github.io/Tower-of-Hanoi/
 
 A browser game built with plain HTML, CSS and JavaScript. No libraries, no build step.
 ## Run it on your computer
@@ -59,4 +59,4 @@ Also checked: the 3-disk solver gives the brief's 7 moves (A→C, A→B, C→B, 
 
 ## GitHub Pages
 
-This repo is served from the `main` branch, root folder (Settings → Pages → Deploy from a branch → `main` / `(root)`). Every push to `main` updates https://pleasure1347.github.io/Tower-of-Hanoi-/ within a minute or two.
+This repo is served from the `main` branch, root folder (Settings → Pages → Deploy from a branch → `main` / `(root)`). Every push to `main` updates https://pleasure1347.github.io/Tower-of-Hanoi/ within a minute or two.
