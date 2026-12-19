@@ -178,4 +178,14 @@ button.on{background:var(--accent);color:var(--on-accent);border-color:var(--acc
   .clock{margin-left:0}
   .tabs{margin-left:0}
 }
+/* ---------- Phones: header controls on their own rows, start card fits the board ---------- */
+@media (max-width:600px){
+  .clock{width:100%;flex-wrap:wrap;gap:8px}
+  .timer-card{order:-1;flex:1 1 100%;justify-content:center}
+  #timeSelect,#startBtn,#themeBtn{flex:1 1 0;min-width:0;white-space:nowrap}
+  .board-wrap{min-height:440px}
+  .cover{align-items:flex-start;padding:10px}
+  .cover .cover-card{padding:12px 14px;gap:8px}
+  .cover p{font-size:15px}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
