@@ -140,6 +140,7 @@ button.on{background:var(--accent);color:var(--on-accent);border-color:var(--acc
 .callstack li:last-child{border-left-color:var(--accent);background:var(--accent-soft);font-weight:700}
 
 .theory{gap:6px;max-height:40%;overflow-y:auto}
+.theory>details{flex-shrink:0} /* open notes stack instead of overlapping */
 .theory summary{cursor:pointer;font-weight:700;font-size:14px;padding:4px 0}
 .theory p{font-size:14px;color:var(--ink-2);padding:2px 0 6px}
 

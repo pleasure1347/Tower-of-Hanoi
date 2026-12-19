@@ -360,6 +360,8 @@
   $("nextLevelBtn").addEventListener("click", () => { $("winModal").hidden = true; newPuzzle(Math.min(5, game.n + 1)); });
   $("againBtn").addEventListener("click", () => { $("winModal").hidden = true; newPuzzle(game.n); });
   $("newSessionBtn").addEventListener("click", () => location.reload());
+  // Back to the start menu: ends this challenge and resets time and disks, like Stop
+  $("menuBtn").addEventListener("click", () => { timer.stop(); location.reload(); });
 
   // Click / keyboard on pegs
   $("board").addEventListener("click", (e) => {
