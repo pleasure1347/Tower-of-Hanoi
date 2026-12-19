@@ -144,7 +144,7 @@
     $("board").classList.toggle("paused", paused);
     const live = started && !over;
     ["hintBtn", "undoBtn", "restartBtn"].forEach((id) => ($(id).disabled = !playable));
-    $("difficulty").disabled = over || paused; // pick the level before or during the challenge
+    $("difficulty").disabled = started || over; // pick the level before Start; after that only Next level moves up
     $("undoBtn").disabled = !playable || game.history.length === 0;
     $("solveBtn").disabled = !live || paused || game.solved;
     $("solveBtn").textContent = solveHandle ? "Stop" : "Auto-solve";
@@ -348,7 +348,7 @@
   $("pauseGameBtn").addEventListener("click", () => setPaused(!paused));
 
   $("restartBtn").addEventListener("click", () => newPuzzle(game.n));
-  $("difficulty").addEventListener("change", (e) => newPuzzle(parseInt(e.target.value, 10)));
+  $("difficulty").addEventListener("change", (e) => { if (!started) newPuzzle(parseInt(e.target.value, 10)); });
   $("nextLevelBtn").addEventListener("click", () => { $("winModal").hidden = true; newPuzzle(Math.min(5, game.n + 1)); });
   $("againBtn").addEventListener("click", () => { $("winModal").hidden = true; newPuzzle(game.n); });
   $("newSessionBtn").addEventListener("click", () => location.reload());
