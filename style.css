@@ -40,6 +40,8 @@ button:focus-visible,select:focus-visible,.peg:focus-visible,summary:focus-visib
 button:disabled,select:disabled{opacity:.4;cursor:not-allowed}
 button.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 button.primary:hover:not(:disabled){background:var(--accent-strong);border-color:var(--accent-strong)}
+button.stop{border-color:var(--bad);color:var(--bad)}
+button.stop:hover:not(:disabled){background:var(--bad-soft)}
 button.ghost{background:transparent}
 [hidden]{display:none!important}
 

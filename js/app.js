@@ -255,12 +255,20 @@
 
   // ---------- Controls ----------
   $("startBtn").addEventListener("click", () => {
-    if (started) return;
+    if (started) { // the same button becomes Stop: end the challenge and go back to the start menu
+      if (window.confirm("Stop the challenge and go back to the start menu? Your progress in this session will be lost.")) {
+        timer.stop();
+        location.reload();
+      }
+      return;
+    }
     try { audio = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { audio = null; }
     started = true;
     $("timeSelect").disabled = true;
-    $("startBtn").disabled = true;
-    $("startBtn").textContent = "Challenge running";
+    $("startBtn").textContent = "Stop";
+    $("startBtn").classList.remove("primary");
+    $("startBtn").classList.add("stop");
+    $("startBtn").setAttribute("aria-label", "Stop the challenge and go back to the start menu");
     timer.start();
     log(`Challenge started: ${game.n} disks, ${ChallengeTimer.format(timer.duration)} on the clock`, "undo");
     say("Go! Click Peg A to pick up the top disk.");
