@@ -70,7 +70,13 @@
           <p><b>Paused.</b> Press <b>Resume</b> to carry on. <span id="pauseNote"></span></p>
         </div>
         <div id="lockCover" class="cover">
-          <p>Press <b>Start Challenge</b> to unlock the board and start the <span id="lenText">20-minute</span> timer. You can change the length next to the timer first.</p>
+          <div class="cover-card">
+            <p>Press <b>Start Challenge</b> to unlock the board and start the <span id="lenText">20-minute</span> timer.</p>
+            <label class="cover-time">How long do you want to play?
+              <select id="coverTime" aria-label="Challenge length"></select>
+            </label>
+            <button id="coverStart" class="primary">Start Challenge</button>
+          </div>
         </div>
       </div>
     </div>

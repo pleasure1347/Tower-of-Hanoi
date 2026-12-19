@@ -74,7 +74,20 @@
     $("timeSelect").value = o.value;
   }
   $("lenText").textContent = lenWords(timer.duration);
-  $("timeSelect").addEventListener("change", (e) => { if (!started) setLength(parseInt(e.target.value, 10)); });
+  // The same choice also sits in the opening popup, so players pick it before they start.
+  $("timeSelect").querySelectorAll("option").forEach((o) => $("coverTime").appendChild(o.cloneNode(true)));
+  $("coverTime").value = $("timeSelect").value;
+  $("timeSelect").addEventListener("change", (e) => {
+    if (started) return;
+    setLength(parseInt(e.target.value, 10));
+    $("coverTime").value = e.target.value;
+  });
+  $("coverTime").addEventListener("change", (e) => {
+    if (started) return;
+    setLength(parseInt(e.target.value, 10));
+    $("timeSelect").value = e.target.value;
+  });
+  $("coverStart").addEventListener("click", () => $("startBtn").click());
 
   function beep(times) {
     if (!audio) return;
