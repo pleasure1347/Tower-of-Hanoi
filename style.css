@@ -188,5 +188,8 @@ button.on{background:var(--accent);color:var(--on-accent);border-color:var(--acc
   .cover{align-items:flex-start;padding:10px}
   .cover .cover-card{padding:12px 14px;gap:8px}
   .cover p{font-size:15px}
+  /* start popup: a fixed overlay centred on the phone screen, no scrolling needed */
+  #lockCover{position:fixed;inset:0;z-index:60;align-items:center;padding:16px;background:rgb(0 0 0 / .55)}
+  #lockCover .cover-card{max-width:360px;width:100%;max-height:calc(100dvh - 32px);overflow-y:auto}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
